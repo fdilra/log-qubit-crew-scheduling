@@ -3,7 +3,7 @@
 **2nd Place — QubiTO Quantum Hackathon 2026 (Accenture Challenge, Politecnico di Torino)**
 *Team Entagl3d*
 
-A hybrid variational quantum algorithm for railway/transit **crew scheduling** that encodes all surviving feasible duties into a **logarithmic qubit register** ($\lceil \log_2 M \rceil$ qubits for $M$ candidate duties). Every readout is **feasible by construction**—even under real QPU noise—without penalty terms or classical repair.
+A hybrid variational quantum algorithm for railway/transit **crew scheduling** that encodes all surviving feasible duties into a **logarithmic qubit register** ($`\lceil \log_2 M \rceil`$ qubits for $M$ candidate duties). Every readout is **feasible by construction**—even under real QPU noise—without penalty terms or classical repair.
 
 On the largest challenge timetable (197 routes, 18 stations, 5,305 feasible duties), exact optimality-preserving preprocessing and logarithmic encoding compress the problem to **11 qubits** (compared to 1,874 qubits for a one-hot encoding). The pipeline was executed on an ideal simulator as well as real superconducting QPUs (**PoliTO Lagrange** and **IQM Garnet**), with every submitted schedule verified by the official `judge.py`.
 
@@ -29,7 +29,7 @@ We build an implicit temporal connection graph ($O(N \log N)$), enumerate all $P
 
 ![Preprocessing pipeline](docs/assets/preprocessing.png)
 
-| Instance | Routes | Stations | Feasible Duties $P$ | Maximal Duties | Fixed Duties | Candidates $M$ | Residual Routes | Qubits $\lceil \log_2 M \rceil$ |
+| Instance | Routes | Stations | Feasible Duties $P$ | Maximal Duties | Fixed Duties | Candidates $M$ | Residual Routes | Qubits $`\lceil \log_2 M \rceil`$ |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `small` | 15 | 4 | 21 | 10 | 3 | 4 | 4 | **2** |
 | `mediumA` | 60 | 6 | 657 | 268 | 0 | 248 | 55 | **8** |
@@ -38,19 +38,21 @@ We build an implicit temporal connection graph ($O(N \log N)$), enumerate all $P
 
 ### 2. Logarithmic-Register Priority VQA
 
-Each of the $M$ surviving candidate duties is assigned a computational basis state $|j\rangle$ of $n = \lceil \log_2 M \rceil$ qubits. A real hardware-efficient ansatz ($H$, then $L+1$ layers of $R_Y(\theta)$ rotations interleaved with linear CNOT chains) prepares a probability distribution $w_s = |\psi_s(\theta)|^2$.
+Each of the $M$ surviving candidate duties is assigned a computational basis state $`|j\rangle`$ of $`n = \lceil \log_2 M \rceil`$ qubits. A real hardware-efficient ansatz ($H$, then $L+1$ layers of $`R_Y(\theta)`$ rotations interleaved with linear CNOT chains) prepares a probability distribution $`w_s = |\psi_s(\theta)|^2`$.
 
 We minimize the smooth **Priority energy** ($\varepsilon = 5 \times 10^{-4}$) using exact adjoint gradients and L-BFGS-B with $\beta$-annealing ($\beta: 1 \to 64$), restarts, and basin hops:
 
-$$q_{r,s} = \frac{(w_s + \varepsilon)^\beta}{\sum_{s' \in C_r} (w_{s'} + \varepsilon)^\beta}, \qquad E_\beta(\theta) = \sum_s \left[ 1 - \prod_{r:\, s \in C_r} (1 - q_{r,s}) \right]$$
+```math
+q_{r,s} = \frac{(w_s + \varepsilon)^\beta}{\sum_{s' \in C_r} (w_{s'} + \varepsilon)^\beta}, \qquad E_\beta(\theta) = \sum_s \left[ 1 - \prod_{r:\, s \in C_r} (1 - q_{r,s}) \right]
+```
 
-As $\beta \to \infty$ (with unique per-route maxima), $E_\beta(\theta)$ converges to the exact number of distinct duties selected by the readout. The classical optimizer and checkpoint selector observe only the quantum parameters $\theta$, energy $E_\beta(\theta)$, and gradient $\nabla E_\beta(\theta)$.
+As $\beta \to \infty$ (with unique per-route maxima), $`E_\beta(\theta)`$ converges to the exact number of distinct duties selected by the readout. The classical optimizer and checkpoint selector observe only the quantum parameters $\theta$, energy $`E_\beta(\theta)`$, and gradient $`\nabla E_\beta(\theta)`$.
 
 ![Quantum algorithm pipeline](docs/assets/quantum_algorithm.png)
 
 ### 3. Fixed Deterministic Readout (No Classical Repair)
 
-From measured shot counts $\hat{n}_s$, each residual route $r$ deterministically selects its highest-count covering duty $s^*(r) = \arg\max_{s \in C_r} \hat{n}_s$ (breaking ties by smallest register index). The final crew is $F \cup \{s^*(r) : r \in R\}$. Because every candidate is a complete feasible duty and every route always has a winner, **any** non-negative distribution with non-zero mass on the $M$ candidate states—including noisy QPU samples—decodes to a valid schedule.
+From measured shot counts $`\hat{n}_s`$, each residual route $r$ deterministically selects its highest-count covering duty $`s^*(r) = \arg\max_{s \in C_r} \hat{n}_s`$ (breaking ties by smallest register index). The final crew is $`F \cup \{s^*(r) : r \in R\}`$. Because every candidate is a complete feasible duty and every route always has a winner, **any** non-negative distribution with non-zero mass on the $M$ candidate states—including noisy QPU samples—decodes to a valid schedule.
 
 ![Postprocessing pipeline](docs/assets/postprocessing.png)
 
@@ -61,18 +63,18 @@ From measured shot counts $\hat{n}_s$, each residual route $r$ deterministically
 Detailed proofs are provided in [docs/algorithm_explanation.pdf](docs/algorithm_explanation.pdf) (Section 8):
 
 1. **Structural validity:** Every non-negative weight vector over the register (with non-zero candidate support in `decoding.py`) decodes to a valid schedule covering all original routes.
-2. **Reachability:** There exists an $n$-qubit state $|\psi\rangle$ whose readout achieves the exact global optimum $N^*$.
-3. **Zero relaxation gap:** $\min_q E(q) = \mathrm{OPT}'$ with no penalty hyperparameters to tune.
-4. **Qubit lower bound:** Reading one weight per candidate from one circuit in a single basis requires at least $\lceil \log_2 M \rceil$ qubits.
+2. **Reachability:** There exists an $n$-qubit state $`|\psi\rangle`$ whose readout achieves the exact global optimum $`N^*`$.
+3. **Zero relaxation gap:** $`\min_q E(q) = \mathrm{OPT}'`$ with no penalty hyperparameters to tune.
+4. **Qubit lower bound:** Reading one weight per candidate from one circuit in a single basis requires at least $`\lceil \log_2 M \rceil`$ qubits.
 5. **Entanglement is necessary:** On `small`, no full-support product state can decode to an optimal crew; the optimal register states are Bell-type entangled states.
 
 ---
 
 ## Results
 
-All outputs below (saved in `results/*_energysel/` and summarized in [results/resource_summary.md](results/resource_summary.md)) were verified as `VALID` with [judge.py](judge.py) using a single run (`best-of-1`). Certified classical optima $N^*$ come from an exact Multi-Commodity Flow MILP ([benchmark/benchmark_report.md](benchmark/benchmark_report.md)), used strictly as an offline reference. An additional 32-restart ablation on `large` (`results/ideal_simulator_energysel_r32/`) likewise reached $N = 45$.
+All outputs below (saved in `results/*_energysel/` and summarized in [results/resource_summary.md](results/resource_summary.md)) were verified as `VALID` with [judge.py](judge.py) using a single run (`best-of-1`). Certified classical optima $`N^*`$ come from an exact Multi-Commodity Flow MILP ([benchmark/benchmark_report.md](benchmark/benchmark_report.md)), used strictly as an offline reference. An additional 32-restart ablation on `large` (`results/ideal_simulator_energysel_r32/`) likewise reached $N = 45$.
 
-| Instance | Platform | Valid | Crew $N$ | Certified Opt $N^*$ | Gap | Qubits | Layers | Logical CNOTs | Transpiled Depth / 2Q | Shots |
+| Instance | Platform | Valid | Crew $N$ | Certified Opt $`N^*`$ | Gap | Qubits | Layers | Logical CNOTs | Transpiled Depth / 2Q | Shots |
 | :--- | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: | ---: |
 | `small` | Ideal Simulator | Yes | **5** | 5 | 0 | 2 | 2 | 2 | 6 / 2 | 4,096 |
 | `small` | **Lagrange QPU (PoliTO)** | Yes | **5** | 5 | 0 | 2 | 2 | 2 | 6 / 2 CZ | 1,024 |
@@ -87,7 +89,7 @@ All outputs below (saved in `results/*_energysel/` and summarized in [results/re
 
 - **Classical statevector training:** Circuit parameters $\theta$ are trained on an exact NumPy statevector simulator; QPUs only sample the final trained circuits.
 - **Explicit candidate pool:** Priority VQA requires the complete explicit maximal duty pool. If the candidate sweep exceeds the work budget or the timetable contains zero-duration cycles, `schedule_generator.prepare()` returns an implicit `SlotModel` (a separate QUBO path) and Priority VQA aborts with a `ValueError`.
-- **Large-instance gap & hardware noise:** `large` reaches $N = 45$ vs. $N^* = 40$ noiselessly and degrades to $N = 71$ on Garnet due to shallow hardware depth ($L = 2$) and noise spreading shots across many duties.
+- **Large-instance gap & hardware noise:** `large` reaches $N = 45$ vs. $`N^* = 40`$ noiselessly and degrades to $N = 71$ on Garnet due to shallow hardware depth ($L = 2$) and noise spreading shots across many duties.
 - **Unused basis states:** When $M$ is not a power of two (e.g., 174 of 2,048 states on `large`), shots on unused states are ignored (0–10.3% of shots across the 8 runs).
 
 ---

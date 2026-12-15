@@ -1,0 +1,123 @@
+{
+  "platform": "garnet",
+  "P": 2899,
+  "maximal": 227,
+  "fixed": 1,
+  "candidates": 124,
+  "residual_trips": 31,
+  "overlap_lower_bound": 5,
+  "reduction_options": {
+    "essential": true,
+    "dominance": true
+  },
+  "reduction_stop": "fixed_point",
+  "reduction_rules": {
+    "duplicate_row": 7,
+    "implied_row": 15,
+    "dominated_column": 102,
+    "fixed": 1
+  },
+  "reduction_passes": 4,
+  "reduction_work": 67845,
+  "reduction_budget": 1243584,
+  "register_fingerprint": "945444efd9869d7a",
+  "qubits": 7,
+  "unused_states": 4,
+  "layers": 3,
+  "parameters": 28,
+  "logical_cnots": 18,
+  "reused_trained_params": true,
+  "training_settings": {
+    "layers": 3,
+    "restarts": 8,
+    "hops": 10,
+    "maxiter": 1000,
+    "seed": 0,
+    "workers": 3,
+    "betas": [
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0,
+      16.0,
+      24.0,
+      32.0,
+      64.0
+    ],
+    "hop_betas": [
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0,
+      64.0
+    ],
+    "init_scale": 0.1,
+    "hop_sigma": 0.3,
+    "mu": 0.0
+  },
+  "best_training_checkpoint": {
+    "restart": 5,
+    "hop": 1,
+    "beta": 2.0,
+    "energy": 9.177342348684936,
+    "energy_ref": 8.999999999999,
+    "beta_ref": 64.0,
+    "iterations": 349,
+    "evaluations": 432,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "training_steps": 576,
+  "objective_evaluations": 13394,
+  "statevector_people": 10,
+  "num_circuits": 1,
+  "num_runs": 1,
+  "shots": 4096,
+  "transpiled_metrics": {
+    "num_qubits": 20,
+    "depth": 22,
+    "size": 68,
+    "two_qubit_gates": 18,
+    "op_counts": {
+      "r": 43,
+      "cz": 18,
+      "measure": 7
+    },
+    "optimization_level": 3
+  },
+  "preprocess_seconds": 0.0224,
+  "train_seconds": 27.4649,
+  "quantum_exec_seconds": 11.1928,
+  "num_routes": 57,
+  "num_assignments": 92,
+  "people": 10,
+  "meets_lower_bound": false,
+  "selected_run_index": 0,
+  "people_per_run": [
+    10
+  ],
+  "run_errors": [
+    null
+  ],
+  "zero_support_routes": [],
+  "unused_mass": 0.085693359375,
+  "selected_indices": [
+    2,
+    8,
+    12,
+    22,
+    30,
+    96,
+    98,
+    115,
+    120
+  ],
+  "validated_locally": true,
+  "instance_csv": "/home/jovyan/work/git/solver-qutohack-2026-team-03/Src/instances/instance_mediumB.csv",
+  "output_csv": "/home/jovyan/work/git/solver-qutohack-2026-team-03/Src/results/garnet_energysel/solution_mediumB.csv"
+}

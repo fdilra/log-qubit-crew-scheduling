@@ -1,0 +1,15 @@
+# Core numerical and quantum simulation stack
+numpy>=1.26
+scipy>=1.11
+qiskit>=1.2
+qiskit-aer>=0.15
+
+# Notebook execution
+jupyter>=1.0
+
+# Optional: classical exact MILP benchmark (benchmark/solve_benchmark.py)
+highspy>=1.7
+
+# Optional: real QPU execution on PoliTO Lagrange (IQM Spark) and IQM Resonance (Garnet)
+# iqm-client[qiskit]>=20.0
+# lagrangeclient  # install with: --extra-index-url https://gitlab.linksfoundation.com/api/v4/projects/1709/packages/pypi/simple

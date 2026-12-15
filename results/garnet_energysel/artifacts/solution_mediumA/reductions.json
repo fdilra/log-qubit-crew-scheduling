@@ -1,0 +1,152 @@
+[
+  {
+    "rule": "implied_row",
+    "removed": 1,
+    "witness": 6,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 16,
+    "witness": 6,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 51,
+    "witness": 7,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 19,
+    "witness": 27,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 60,
+    "witness": 49,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 31,
+    "witness": 32,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 45,
+    "witness": 46,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 74,
+    "witness": 69,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 75,
+    "witness": 70,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 76,
+    "witness": 65,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 156,
+    "witness": 80,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 163,
+    "witness": 83,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 169,
+    "witness": 85,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 177,
+    "witness": 89,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 196,
+    "witness": 96,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 203,
+    "witness": 99,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 205,
+    "witness": 207,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 206,
+    "witness": 208,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 213,
+    "witness": 103,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 219,
+    "witness": 105,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 225,
+    "witness": 107,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 243,
+    "witness": 62,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 250,
+    "witness": 65,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 256,
+    "witness": 67,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 264,
+    "witness": 71,
+    "step": 1
+  }
+]

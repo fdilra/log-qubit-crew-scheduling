@@ -1,0 +1,6 @@
+route_id,dep_station,dep_time,arr_station,arr_time
+1,1,480,2,540
+2,2,560,3,620
+3,3,640,1,720
+4,2,600,1,660
+5,1,700,2,760

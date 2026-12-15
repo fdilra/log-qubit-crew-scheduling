@@ -1,0 +1,752 @@
+[
+  {
+    "rule": "duplicate_row",
+    "removed": 19,
+    "witness": 14,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 22,
+    "witness": 13,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 23,
+    "witness": 10,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 29,
+    "witness": 20,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 36,
+    "witness": 30,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 47,
+    "witness": 40,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 49,
+    "witness": 46,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 32,
+    "witness": 4,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 9,
+    "witness": 5,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 15,
+    "witness": 5,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 14,
+    "witness": 11,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 18,
+    "witness": 20,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 34,
+    "witness": 20,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 42,
+    "witness": 30,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 17,
+    "witness": 33,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 31,
+    "witness": 39,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 44,
+    "witness": 39,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 38,
+    "witness": 40,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 37,
+    "witness": 41,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 57,
+    "witness": 52,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 2,
+    "witness": 0,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 3,
+    "witness": 4,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 7,
+    "witness": 5,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 11,
+    "witness": 8,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 12,
+    "witness": 9,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 18,
+    "witness": 19,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 21,
+    "witness": 19,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 24,
+    "witness": 19,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 25,
+    "witness": 19,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 26,
+    "witness": 20,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 29,
+    "witness": 28,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 31,
+    "witness": 30,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 32,
+    "witness": 19,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 34,
+    "witness": 33,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 35,
+    "witness": 33,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 36,
+    "witness": 33,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 47,
+    "witness": 46,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 50,
+    "witness": 51,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 58,
+    "witness": 56,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 64,
+    "witness": 63,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 67,
+    "witness": 66,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 70,
+    "witness": 68,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 76,
+    "witness": 74,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 80,
+    "witness": 74,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 85,
+    "witness": 82,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 90,
+    "witness": 87,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 94,
+    "witness": 91,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 98,
+    "witness": 97,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 101,
+    "witness": 99,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 112,
+    "witness": 106,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 113,
+    "witness": 107,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 114,
+    "witness": 108,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 122,
+    "witness": 116,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 123,
+    "witness": 117,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 124,
+    "witness": 118,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 131,
+    "witness": 125,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 132,
+    "witness": 126,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 133,
+    "witness": 127,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 136,
+    "witness": 116,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 141,
+    "witness": 137,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 142,
+    "witness": 109,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 148,
+    "witness": 144,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 151,
+    "witness": 153,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 154,
+    "witness": 149,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 155,
+    "witness": 150,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 156,
+    "witness": 125,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 157,
+    "witness": 126,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 158,
+    "witness": 127,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 161,
+    "witness": 163,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 164,
+    "witness": 159,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 165,
+    "witness": 160,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 172,
+    "witness": 163,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 173,
+    "witness": 159,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 174,
+    "witness": 160,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 179,
+    "witness": 175,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 180,
+    "witness": 169,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 186,
+    "witness": 182,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 187,
+    "witness": 159,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 188,
+    "witness": 160,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 189,
+    "witness": 163,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 190,
+    "witness": 162,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 191,
+    "witness": 163,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 192,
+    "witness": 159,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 193,
+    "witness": 160,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 194,
+    "witness": 166,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 195,
+    "witness": 167,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 196,
+    "witness": 168,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 205,
+    "witness": 201,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 206,
+    "witness": 207,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 212,
+    "witness": 208,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 215,
+    "witness": 217,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 218,
+    "witness": 213,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 219,
+    "witness": 214,
+    "step": 1
+  },
+  {
+    "rule": "fixed",
+    "column": 33,
+    "route": 21,
+    "step": 2
+  },
+  {
+    "rule": "implied_row",
+    "removed": 35,
+    "witness": 48,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 13,
+    "witness": 1,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 14,
+    "witness": 0,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 20,
+    "witness": 19,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 30,
+    "witness": 19,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 39,
+    "witness": 38,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 62,
+    "witness": 61,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 65,
+    "witness": 66,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 71,
+    "witness": 63,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 77,
+    "witness": 74,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 78,
+    "witness": 74,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 83,
+    "witness": 81,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 88,
+    "witness": 86,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 91,
+    "witness": 87,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 92,
+    "witness": 86,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 93,
+    "witness": 89,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 96,
+    "witness": 97,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 102,
+    "witness": 97,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 125,
+    "witness": 116,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 126,
+    "witness": 117,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 127,
+    "witness": 118,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 128,
+    "witness": 119,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 129,
+    "witness": 120,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 130,
+    "witness": 121,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 166,
+    "witness": 163,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 167,
+    "witness": 159,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 168,
+    "witness": 160,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 220,
+    "witness": 203,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 221,
+    "witness": 204,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 222,
+    "witness": 201,
+    "step": 2
+  },
+  {
+    "rule": "implied_row",
+    "removed": 51,
+    "witness": 2,
+    "step": 3
+  }
+]

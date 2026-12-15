@@ -1,0 +1,9 @@
+instance,platform,judge_valid,people,benchmark_opt,statevector_people,overlap_lower_bound,qubits,layers,parameters,logical_cnots,transpiled_depth,transpiled_2q_gates,shots,num_runs,selected_run_index,reused_trained_params,restarts,hops,maxiter,P,maximal,fixed,candidates,zero_support_routes_count,unused_mass,elapsed_seconds,job_ids,output_csv
+small,ideal_simulator,True,5,5,5,3,2,2,6,2,6,2,4096,1,0,False,8,10,1000,21,10,3,4,0,0.0,6.079,,results/ideal_simulator_energysel/solution_small.csv
+small,lagrange,True,5,5,5,3,2,2,6,2,6,2,1024,1,0,True,8,10,1000,21,10,3,4,0,0.0,423.229,,results/lagrange_energysel/solution_small.csv
+mediumA,ideal_simulator,True,16,16,16,10,8,24,200,168,79,168,4096,1,0,False,8,10,1000,657,268,0,248,0,0.005859,508.292,,results/ideal_simulator_energysel/solution_mediumA.csv
+mediumA,garnet,True,18,16,18,10,8,3,32,21,24,21,4096,1,0,True,8,10,1000,657,268,0,248,0,0.015381,4.202,,results/garnet_energysel/solution_mediumA.csv
+mediumB,ideal_simulator,True,10,10,10,5,7,24,175,144,78,144,4096,1,0,False,8,10,1000,2899,227,1,124,1,0.0,131.487,,results/ideal_simulator_energysel/solution_mediumB.csv
+mediumB,garnet,True,10,10,10,5,7,3,28,18,22,18,4096,1,0,True,8,10,1000,2899,227,1,124,0,0.085693,11.215,,results/garnet_energysel/solution_mediumB.csv
+large,ideal_simulator,True,45,40,45,24,11,24,275,240,82,240,4096,1,0,False,8,10,1000,5305,1918,0,1874,0,0.092285,277.794,,results/ideal_simulator_energysel/solution_large.csv
+large,garnet,True,71,40,55,24,11,2,33,20,26,20,4096,1,0,True,8,10,1000,5305,1918,0,1874,1,0.103271,12.431,,results/garnet_energysel/solution_large.csv

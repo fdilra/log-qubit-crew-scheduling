@@ -1,0 +1,35 @@
+# Local QPU credentials & secrets (never commit!)
+.env
+.env.*
+!.env.example
+secrets/
+tokens.json
+*token*.txt
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.jupyter/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Pipeline temporary outputs
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

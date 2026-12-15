@@ -1,0 +1,116 @@
+{
+  "platform": "lagrange",
+  "P": 21,
+  "maximal": 10,
+  "fixed": 3,
+  "candidates": 4,
+  "residual_trips": 4,
+  "overlap_lower_bound": 3,
+  "reduction_options": {
+    "essential": true,
+    "dominance": true
+  },
+  "reduction_stop": "fixed_point",
+  "reduction_rules": {
+    "fixed": 3,
+    "duplicate_row": 2,
+    "implied_row": 2,
+    "dominated_column": 3
+  },
+  "reduction_passes": 4,
+  "reduction_work": 303,
+  "reduction_budget": 5040,
+  "register_fingerprint": "823e6e29976ecd84",
+  "qubits": 2,
+  "unused_states": 0,
+  "layers": 2,
+  "parameters": 6,
+  "logical_cnots": 2,
+  "reused_trained_params": true,
+  "training_settings": {
+    "layers": 0,
+    "restarts": 8,
+    "hops": 10,
+    "maxiter": 1000,
+    "seed": 0,
+    "workers": 4,
+    "betas": [
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0,
+      16.0,
+      24.0,
+      32.0,
+      64.0
+    ],
+    "hop_betas": [
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0,
+      64.0
+    ],
+    "init_scale": 0.1,
+    "hop_sigma": 0.3,
+    "mu": 0.0
+  },
+  "best_training_checkpoint": {
+    "restart": 0,
+    "hop": 0,
+    "beta": 1.0,
+    "energy": 2.0039880319999033,
+    "energy_ref": 2.0,
+    "beta_ref": 64.0,
+    "iterations": 14,
+    "evaluations": 21,
+    "converged": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "training_steps": 576,
+  "objective_evaluations": 1771,
+  "statevector_people": 5,
+  "num_circuits": 1,
+  "num_runs": 1,
+  "shots": 1024,
+  "transpiled_metrics": {
+    "num_qubits": 5,
+    "depth": 6,
+    "size": 10,
+    "two_qubit_gates": 2,
+    "op_counts": {
+      "r": 6,
+      "cz": 2,
+      "measure": 2
+    },
+    "optimization_level": 3
+  },
+  "preprocess_seconds": 0.0007,
+  "train_seconds": 1.0849,
+  "quantum_exec_seconds": 423.2287,
+  "num_routes": 15,
+  "num_assignments": 17,
+  "people": 5,
+  "meets_lower_bound": false,
+  "selected_run_index": 0,
+  "people_per_run": [
+    5
+  ],
+  "run_errors": [
+    null
+  ],
+  "zero_support_routes": [],
+  "unused_mass": 0.0,
+  "selected_indices": [
+    0,
+    3
+  ],
+  "validated_locally": true,
+  "instance_csv": "instances/instance_small.csv",
+  "output_csv": "results/lagrange_energysel/solution_small.csv"
+}

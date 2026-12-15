@@ -1,0 +1,62 @@
+[
+  {
+    "rule": "fixed",
+    "column": 0,
+    "route": 14,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 13,
+    "witness": 3,
+    "step": 1
+  },
+  {
+    "rule": "duplicate_row",
+    "removed": 15,
+    "witness": 2,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 9,
+    "witness": 4,
+    "step": 1
+  },
+  {
+    "rule": "implied_row",
+    "removed": 1,
+    "witness": 12,
+    "step": 1
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 2,
+    "witness": 1,
+    "step": 1
+  },
+  {
+    "rule": "fixed",
+    "column": 1,
+    "route": 3,
+    "step": 2
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 9,
+    "witness": 7,
+    "step": 2
+  },
+  {
+    "rule": "fixed",
+    "column": 7,
+    "route": 11,
+    "step": 3
+  },
+  {
+    "rule": "dominated_column",
+    "removed": 4,
+    "witness": 3,
+    "step": 3
+  }
+]

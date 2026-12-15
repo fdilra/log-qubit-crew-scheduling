@@ -1,0 +1,126 @@
+{
+  "platform": "ideal_simulator",
+  "P": 2899,
+  "maximal": 227,
+  "fixed": 1,
+  "candidates": 124,
+  "residual_trips": 31,
+  "overlap_lower_bound": 5,
+  "reduction_options": {
+    "essential": true,
+    "dominance": true
+  },
+  "reduction_stop": "fixed_point",
+  "reduction_rules": {
+    "duplicate_row": 7,
+    "implied_row": 15,
+    "dominated_column": 102,
+    "fixed": 1
+  },
+  "reduction_passes": 4,
+  "reduction_work": 67845,
+  "reduction_budget": 1243584,
+  "register_fingerprint": "945444efd9869d7a",
+  "qubits": 7,
+  "unused_states": 4,
+  "layers": 24,
+  "parameters": 175,
+  "logical_cnots": 144,
+  "reused_trained_params": false,
+  "training_settings": {
+    "layers": 0,
+    "restarts": 8,
+    "hops": 10,
+    "maxiter": 1000,
+    "seed": 0,
+    "workers": 3,
+    "betas": [
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0,
+      16.0,
+      24.0,
+      32.0,
+      64.0
+    ],
+    "hop_betas": [
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0,
+      64.0
+    ],
+    "init_scale": 0.1,
+    "hop_sigma": 0.3,
+    "mu": 0.0
+  },
+  "best_training_checkpoint": {
+    "restart": 0,
+    "hop": 5,
+    "beta": 2.0,
+    "energy": 9.006071006141038,
+    "energy_ref": 9.0,
+    "beta_ref": 64.0,
+    "iterations": 101,
+    "evaluations": 110,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "training_steps": 576,
+  "objective_evaluations": 14496,
+  "statevector_people": 10,
+  "num_circuits": 1,
+  "num_runs": 1,
+  "shots": 4096,
+  "transpiled_metrics": {
+    "num_qubits": 7,
+    "depth": 78,
+    "size": 326,
+    "two_qubit_gates": 144,
+    "op_counts": {
+      "ry": 168,
+      "cx": 144,
+      "u3": 7,
+      "measure": 7
+    },
+    "optimization_level": 1
+  },
+  "preprocess_seconds": 0.015,
+  "train_seconds": 124.7855,
+  "quantum_exec_seconds": 6.6864,
+  "num_routes": 57,
+  "num_assignments": 88,
+  "people": 10,
+  "meets_lower_bound": false,
+  "selected_run_index": 0,
+  "people_per_run": [
+    10
+  ],
+  "run_errors": [
+    null
+  ],
+  "zero_support_routes": [
+    4
+  ],
+  "unused_mass": 0.0,
+  "selected_indices": [
+    0,
+    5,
+    12,
+    29,
+    60,
+    95,
+    98,
+    115,
+    119
+  ],
+  "validated_locally": true,
+  "instance_csv": "/home/jovyan/work/git/solver-qutohack-2026-team-03/Src/instances/instance_mediumB.csv",
+  "output_csv": "/home/jovyan/work/git/solver-qutohack-2026-team-03/Src/results/ideal_simulator_energysel/solution_mediumB.csv"
+}
